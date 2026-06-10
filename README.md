@@ -19,32 +19,7 @@ A highly professional, fast, and fully responsive digital assistance hub and doc
 
 ---
 
-## Getting Started
-
-### Prerequisites
-Make sure you have [Node.js](https://nodejs.org/) installed (v18 or higher recommended).
-
-### Installation
-1. Clone the repository or navigate to the project directory:
-   ```bash
-   git clone <your-repository-url>
-   cd KartikOnlineServices
-   ```
-
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-3. Run the local development server:
-   ```bash
-   npm run dev
-   ```
-   Open [http://localhost:5173](http://localhost:5173) in your browser to view the app.
-
-### Production Build
-To compile and optimize the app for production:
-```bash
-npm run build
-```
-The optimized files will be outputted to the `dist/` directory, ready to be hosted on any static platform.
+## Languages Used
+- **JavaScript (ES6+)** - Dynamic interactive rendering and layout transitions.
+- **HTML5** - Semantic document structure.
+- **CSS3** - Custom scrollbar, layout, and tailwind animations.
