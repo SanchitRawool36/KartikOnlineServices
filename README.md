@@ -48,31 +48,3 @@ To compile and optimize the app for production:
 npm run build
 ```
 The optimized files will be outputted to the `dist/` directory, ready to be hosted on any static platform.
-
----
-
-## How to Deploy on Netlify
-
-Netlify is the perfect hosting platform for static Vite/React apps. Follow these steps to host your site live:
-
-### Method 1: Continuous Deployment via GitHub (Recommended)
-1. **Push to GitHub:** Follow the instructions below to upload your project to GitHub.
-2. **Connect to Netlify:**
-   - Sign up or log in to [Netlify](https://www.netlify.com/).
-   - Click **Add new site** → **Import an existing project**.
-   - Choose **GitHub** and authorize Netlify.
-   - Select your `KartikOnlineServices` repository.
-3. **Configure Build Settings:**
-   - **Branch to deploy:** `main` (or `master`)
-   - **Build command:** `npm run build`
-   - **Publish directory:** `dist`
-4. Click **Deploy KartikOnlineServices**. Netlify will build and host your site, automatically updating every time you push new code to GitHub!
-
-### Method 2: Manual Drag & Drop
-1. Run the build command locally:
-   ```bash
-   npm run build
-   ```
-2. Go to [Netlify App Drop](https://app.netlify.com/drop).
-3. Drag and drop the compiled `dist` folder directly onto the page.
-4. Your site will be deployed instantly!
